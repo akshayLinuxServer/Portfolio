@@ -36,7 +36,9 @@
     </nav>
 
     <main class="container">
-      <section class="hero">
+      <section id="home" class="hero section">
+        <div class="hero-content">
+          <div class="greeting">Hi, my name is</div>
         <h1>
           I am a <span id="typewriter"></span><span class="cursor">|</span>
         </h1>
@@ -69,6 +71,108 @@
           <i class="fa-brands fa-html5"></i>
           <i class="fa-brands fa-css3-alt"></i>
           <i class="fa-brands fa-node"></i>
+        </div>
+      </section>
+
+        </div>
+      </section>
+
+      <!-- NEW: Experience Section -->
+      <section id="experience" class="section">
+        <h2 class="section-title"><span>02.</span> Work Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2023 - Present</div>
+            <div class="timeline-content">
+              <h3>Senior Backend Engineer</h3>
+              <h4>TechCorp Solutions</h4>
+              <p>
+                Architecting microservices using .NET 8. Optimized SQL interaction
+                reducing query times by 40%. Leading a team of 4 developers.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2021 - 2023</div>
+            <div class="timeline-content">
+              <h3>Full Stack Developer</h3>
+              <h4>Innovate Web</h4>
+              <p>
+                Built responsive Angular frontends and integrated them with C# Web
+                APIs. Implemented CI/CD pipelines using Azure DevOps.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2020 - 2021</div>
+            <div class="timeline-content">
+              <h3>Junior Developer</h3>
+              <h4>StartUp Inc</h4>
+              <p>
+                Collaborated on database schema design. Assisted in migrating
+                legacy monoliths to modern RESTful services.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW: Projects Section -->
+      <section id="projects" class="section">
+        <h2 class="section-title"><span>03.</span> Featured Projects</h2>
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-visual gradient-1">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>E-Commerce Microservices</h3>
+                <div class="project-links">
+                  <a href="#"><i class="fa-brands fa-github"></i></a>
+                  <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+              <p>
+                A scalable backend system for a high-traffic retail platform.
+                Features include distributed caching, message queues with RabbitMQ,
+                and secure payment processing.
+              </p>
+              <ul class="project-tech">
+                <li>.NET 8</li>
+                <li>RabbitMQ</li>
+                <li>Docker</li>
+                <li>Redis</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-visual gradient-2">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Analytics Dashboard</h3>
+                <div class="project-links">
+                  <a href="#"><i class="fa-brands fa-github"></i></a>
+                  <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+              <p>
+                Real-time data visualization tool for marketing metrics. Built
+                with Angular and signals for high-performance updates.
+              </p>
+              <ul class="project-tech">
+                <li>Angular</li>
+                <li>TypeScript</li>
+                <li>D3.js</li>
+                <li>RxJS</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </section>
 
