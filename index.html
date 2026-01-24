@@ -8,7 +8,7 @@
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
 
@@ -19,7 +19,21 @@
     />
   </head>
   <body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
     <div class="background-glow"></div>
+
+    <nav class="navbar">
+      <div class="nav-content">
+        <div class="logo">Portfolio.</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#expertise">Skills</a></li>
+          <li><a href="#projects">Work</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary nav-btn">Contact</a>
+      </div>
+    </nav>
 
     <main class="container">
       <section class="hero">
@@ -30,6 +44,10 @@
           Building scalable backend systems and high-performance web
           applications.
         </p>
+        <div class="cta-group">
+          <a href="#contact" class="btn-primary">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#projects" class="btn-secondary">View Work</a>
+        </div>
       </section>
       <section class="tech-marquee">
         <div class="marquee-track">
